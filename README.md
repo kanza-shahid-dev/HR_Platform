@@ -31,19 +31,16 @@ Server runs on http://localhost:3001
    ```bash
    npm install
 
-
 3. Start the server:
    ```bash
     npm run dev
 Application runs on http://localhost:3000
 
 ### Running Tests - Backend
-    ```bash
          cd backend
          npm test
 
 ### Running Tests - Frontned
-    ```bash
        cd frontend
          npm test
 
