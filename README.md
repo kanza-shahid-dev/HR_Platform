@@ -2,11 +2,6 @@
 
 A full-stack leave management system built with Express.js backend and Next.js frontend.
 
-## Setup Instructions
-
-### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn
 
 ### Backend Setup
 1. Navigate to backend directory:
@@ -37,12 +32,12 @@ Server runs on http://localhost:3001
 Application runs on http://localhost:3000
 
 ### Running Tests - Backend
-         cd backend
-         npm test
+    cd backend
+    npm test
 
 ### Running Tests - Frontned
-       cd frontend
-         npm test
+    cd frontend
+    npm test
 
 
 ## Features
