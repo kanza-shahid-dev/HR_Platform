@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import leaveRoute from './src/routes/leaveRoute.js'
 
 const app = express();
 const PORT = 3001;
@@ -8,6 +9,7 @@ const PORT = 3001;
 app.use(cors());
 app.use(express.json());
 
+app.use('/leave', leaveRoute);
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
